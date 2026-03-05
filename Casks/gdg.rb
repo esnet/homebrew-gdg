@@ -3,7 +3,7 @@ cask "gdg" do
   name "gdg"
   desc "Grafana Dash-n-Grab (GDG) -- Dashboard/DataSource Manager for grafana supporting backup/restore to local filesystem, s3, gcs, azure, and other S3 compatible storage engines."
   homepage "https://software.es.net/gdg"
-  version "0.9.2"
+  version "0.9.3"
 
   livecheck do
     skip "Auto-generated on release."
@@ -13,17 +13,17 @@ cask "gdg" do
 
   on_macos do
     url "https://github.com/esnet/gdg/releases/download/v#{version}/gdg_Darwin_all.tar.gz"
-    sha256 "2174ae2c92a31058283873e5093a5f82ce44ed25b7ce95282341cb3cc99b235e"
+    sha256 "b27016bd1f22533b26b89ea4cfd271304dd5665439ceded3280fb920738526f7"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/esnet/gdg/releases/download/v#{version}/gdg_Linux_x86_64.tar.gz"
-      sha256 "eade9b07a3f8ad01787715f93f1966b32301f5baf7d827d52d6b16dd4dfb8613"
+      sha256 "f5795acd915acbfe1ca03c075b647c4434e664f15bb572f587030404ffa1c758"
     end
     on_arm do
       url "https://github.com/esnet/gdg/releases/download/v#{version}/gdg_Linux_arm64.tar.gz"
-      sha256 "3a5b1c90df74da2bcf77890d58c4848b69c8c1ea30378021db8689bafb8fb565"
+      sha256 "bebe35e75dfd81991963d1449fd1f1bca48c39fe8c2b5c9f0ae255306088a23b"
     end
   end
 
